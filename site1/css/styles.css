@@ -1,0 +1,1593 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: lightgrey;
+    height: fit-content;
+}
+
+#wrapper {
+    margin: 0 auto;
+    max-width: 1000px;
+    height: fit-content;
+    display: grid;
+    grid-template-areas:
+    "headergrid"
+    "navgrid"
+    "maingrid"
+    "footergrid";
+    grid-template-columns: minmax(640px, 1000px);
+    grid-template-rows: 210px 50px auto auto;
+    background-color: white;
+}
+
+header {
+    grid-area: headergrid;
+}
+
+header img {
+    margin: 15px auto 0 auto;
+    display: block;
+    width:250px;
+    height: 184px;
+}
+
+.normalnav {
+    grid-area: navgrid;
+    background-color: #110B6B;
+    padding: 5px 0 5px 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    height: 100%;   
+    width: 100%;
+}
+
+.normalnav ul {
+    list-style-type: none;
+}
+
+.normalnav .skip-link {
+    float: left;
+    padding-top: 10px;
+    margin-left: 25px;
+    width: 18%;
+    color: white;
+    display: block;
+    font-size: 14px;
+    text-decoration: underline;  
+}
+
+#mymobilenav {
+    display: none;
+    visibility: hidden;
+}
+
+.normalnav li a {
+    text-decoration: none;
+    text-align: center;
+    font-size: 18px;
+    display: block;
+    padding: 5px 28px 12px 28px;
+    color: white; 
+    font-family: "DM Sans", sans-serif;
+}
+
+.normalnav li:hover {
+    border-radius: 25px;
+    background-color: white;
+}
+
+.normalnav li a:hover {
+    color: black;
+}
+
+.normalnav .active {
+    color: black;
+    background-color: white;
+    border-radius: 25px;
+}
+
+#shop a {
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+    padding: 5px 28px 16px 28px;
+    color: white; 
+    background-color: #110B6B;
+    font-family: "DM Sans", sans-serif;
+}
+
+#shop a:hover{
+    color: black;
+    background-color: white;
+    border-radius: 25px;
+    padding: 5px 28px 12px 28px;
+    margin-bottom: 5px;  
+}
+
+/*COME BACK AND CHECK*/ #shopactive a{
+    text-decoration: none;
+    text-align: center;
+    display: block;
+    color: black;
+    background-color: white;
+    padding: 5px 28px 12px 28px;
+    border-radius: 25px;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.dropdown {
+    text-decoration: none;
+    text-align: center;
+    font-size: 20px;
+    font-family: "DM Sans", sans-serif;
+    height: 50px;
+    width: 120px;
+}
+  
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+  
+.dropdown-content a {
+    color: black;
+    padding: 12px 11px;
+    padding-right: 5px;
+    text-decoration: none;
+    display: block;
+    font-size: 17px
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.summer:hover{
+    border-right: 5px solid red;
+}
+
+.autumn:hover {
+    border-right: 5px solid orange;
+}
+
+.winter:hover {
+    border-right: 5px solid darkblue;
+}
+
+.spring:hover {
+    border-right: 5px solid green;
+}
+
+footer {
+    grid-area: footergrid;
+    background-color:#110B6B;
+    color: white;
+    border-top: solid 15px #110B6B;
+    font-family: "Cormorant Garamond", serif;
+}
+
+footer section {
+    background-image: url("../img/chart.jpg");
+    padding: 40px 0 6em 0;
+    margin-bottom: 25px;
+    border-left: solid 35px #110B6B;
+    border-right: solid 35px #110B6B;
+}
+
+footer section h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 25px;
+    text-align: center;
+    margin: 0 5em 0 5em;
+}
+
+footer form {
+    text-align: center;
+}
+
+footer input[type=text] {
+    margin-top: 2em;
+    padding: 15px 15em 15px 15px;
+    font-size: 17px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+    color:black;
+    border: 0;
+    border-bottom: 5px solid black;
+}
+
+footer .form button {
+    padding: 12px 15px 15px 15px;
+    margin-left: 0;
+    font-size: 10px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+    border-top: 0;
+    border-left: 0;
+    font-size: 17px;
+    color: white;
+    background-color: black;
+}
+
+.footeraside {
+    display: grid;
+    grid-template-areas: "footeraside1 footeraside2 footeraside3";
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    padding-bottom: 30px;
+}
+
+#footeraside1 {
+    grid-area: footeraside1;
+    display: block;
+    visibility:visible;
+}
+
+#footeraside2 {
+    grid-area: footeraside2;
+    text-decoration: none;
+    text-align: center;
+}
+
+.footeraside2 li  {
+    text-decoration: underline;
+    text-align: center;
+    list-style-type:none;
+    margin-top: 10px;
+}
+
+#footeraside3 {
+    grid-area: footeraside3;
+}
+
+.footeraside4 {
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 500;
+    padding: 10px 0 20px 35px;
+    background-color: #090638;
+    margin: 0;
+}
+
+.socialmedia {
+    grid-area: footeraside1;
+    margin: 25px auto 0 auto;
+    display: block;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}
+
+hr {
+    border-top: 10px solid black;
+}
+
+h1 {
+    text-align: center;
+    font-family: "Anton", sans-serif;
+    font-size: 40px;
+}
+
+h2 {
+    font-family: "Anton", sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    text-align: center;
+}
+
+h3 {
+    font-family: "Anton", sans-serif;
+    color: #950101;
+    font-size: 45px;
+}
+
+h4 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+h5 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 40px;
+}
+
+h6 {
+    font-family: "Anton", sans-serif;
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+#indexmain {
+    grid-area: maingrid;
+    margin: 40px 0 30px 50px;
+    text-align: center;
+    display: inline-block;
+}
+
+#indexmain p {
+    margin: 20px 0 20px 0;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+#indexmain img {
+    margin: 0 30px 0 60px;
+    float: right;
+}
+
+#indexmain button {
+    width: 12em;
+    margin-top: 20px;
+    padding: 12px 20px 15px 15px;
+    text-align: center;
+    background-color: black;
+    color: white;
+    font-size: 22px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+}
+
+#errormain {
+    background-color:#110B6B;
+    padding-bottom: 30px;
+}
+
+#errormain a{
+    font-family: "Anton", sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    text-align: center;
+    color: white;
+    
+}
+
+#errormain p {
+    font-family: "Anton", sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    text-align: center;
+    color: white;
+}
+
+#errormain img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#aboutmain {
+    grid-area: maingrid;
+    padding-top: 30px;
+}
+
+#aboutmain aside {
+    background-image: url("../img/aboutback.jpg");
+    padding: 30px 100px 50px 100px;
+}
+
+.accordion {
+    background-color: white;
+    font-family: "DM Sans", sans-serif;
+    font-weight:800;
+    cursor: pointer;
+    width: 100%;
+    padding: 20px;
+    border-radius: 25px;
+    border: none;
+    text-align: left;
+    display: flex;
+    justify-content:space-between;
+    margin-bottom: 20px;
+    font-size: 25px; 
+    color: #110B6B;
+}
+
+.accordion i {
+    font-size: 1.4rem;
+    color: rgba(0,0,0,0.8);
+}
+
+.active, .accordion:hover {
+    background-color:#f1f7f5;
+}
+
+.panel p {
+    color:black;
+    line-height: 1.4;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.panel {
+    padding: 30px 4rem 20px 2rem;
+    background-color: white;
+    border-radius: 25px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    display: none;
+}
+
+
+    
+
+
+
+
+
+
+.abouttable tr, td, th  {
+    border: 1px solid black;
+    text-align: center;
+    
+}
+
+th {
+    font-family: "DM Sans", sans-serif;
+}
+
+td {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.abouttable .product {
+    font-size: 15px;
+    
+    font-family: "DM Sans", sans-serif;
+}
+
+
+
+#shopmain {
+    grid-area: maingrid;
+}
+
+#shopmain section img {
+    padding: 20px 0 20px 25px;
+}
+
+#productmain {
+    grid-area: maingrid;
+}
+
+#productmain img {
+    display: block;
+    float: left;
+    margin-top: 8em;
+}
+
+#productmain aside {
+    float: right;
+    width: 500px;
+    margin: 40px 0 5em 0;
+}
+
+#productmain aside ul p {
+    color: black;
+    font-size: 15px;
+}
+
+#productmain aside img {
+    margin: 0;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    float: none;
+}
+
+#productmain aside li {
+    margin: 5px 10em 5px 20px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 700;
+}
+
+#productmain aside button {
+    float: right;
+    width: 10em;
+    padding: 12px 20px 15px 15px;
+    border: 5px solid #950101;
+    margin-right: 60px;
+    font-size: 17px;
+    text-align: center;
+    background-color: #950101;
+    color: white;
+    font-size: 20px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+}
+
+#notes {
+    margin-top: 8px;
+    margin-bottom: 20px;
+    padding: 15px 15em 50px 15px;
+    font-size: 17px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+    color:black;
+    border: 3px solid black;
+}
+
+#cartmain {
+    grid-area: maingrid;
+    display: grid;
+    grid-template-areas:
+    "cartgrid1 cartgrid2"
+    "cartgrid3 cartgrid2";
+    grid-template-rows: 80px 500px;
+    grid-template-columns: 506px 25em;
+    margin: 20px 0 30px 30px;
+}
+
+#cartgrid1 {
+    grid-area: cartgrid1;
+}
+
+#cartgrid1 p {
+    display: inline-block;
+    margin-left: 2em; 
+    font-family: DM Sans, sans-serif; 
+    font-size: 20px;
+}
+
+#cartgrid3 {
+    grid-area: cartgrid3;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    color:black;
+}
+
+#cartgrid3 p {
+    display: inline-block;
+}
+
+.cartimg {
+    display: block;
+    float: left; 
+    margin-right: 50px;
+}
+
+.cross {
+    margin-left: 10px;
+}
+
+.quantity {
+    display: block; 
+    margin-top:20px;
+}
+
+#cartaside1, #cartaside2, #cartaside3 {
+    margin-top: 30px;
+    float: left;
+    display: block;
+}
+
+#cartgrid2 {
+    grid-area: cartgrid2;
+    width: 90%;
+    background-color:#110B6B;
+    float: right;
+    grid-area: cartgrid2;
+    height: 30em;
+    font-family: "Cormorant Garamond", serif;
+    padding-left: 30px;
+    font-weight: 700;
+    font-size: 18px;
+    margin-left: 50px;
+    color: white;
+    border-radius: 25px;
+}
+
+#cartgrid2 button {
+    width: 15em;
+    padding: 12px 20px 15px 15px;
+    border: 0;
+    margin-right: 60px;
+    text-align: center;
+    background-color: green;
+    color: white;
+    font-size: 20px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+}
+
+/*#formmain img {
+    float: right;
+    padding: 25px 50px 0 0;
+}*/
+
+#formmain {
+    grid-area: maingrid;
+    background-color:#110B6B;
+    margin: 50px 0 50px 0;
+    padding: 40px 0 50px 30px;  
+}
+/*---------------------------FORM CSS--------------------------------*/
+/*---------------------------FORM CSS--------------------------------*/
+#theForm {
+	background-color: white;
+	margin: 0 auto;
+	padding: 14px 14px 14px 20px;
+    float: left;
+    border-radius: 25px;
+    width: 500px;
+}
+
+div.two {
+    clear: both;
+	padding-top: 10px;
+	font-family: "DM Sans", serif;
+	font-size: 15px; 
+}
+
+div.two label {
+	font-weight: 700;
+    display: block;
+	text-align: left;
+}
+
+div.two p {
+	font-weight: 700;
+    display: block;
+	text-align: left;
+	padding-top: 10px;
+	font-family: "DM Sans", serif;
+	font-size: 15px; 
+
+}
+
+
+div.two input, div.two select{
+	float: left;
+	width: 13em;
+    height: 30px;
+	text-align: left;
+    border: 0;
+    border-bottom: 5px solid #110B6B;
+    font-family: "DM Sans", sans-serif;
+    text-decoration: none;
+    font-size: 17px;
+    padding-top: 5px;
+    margin-bottom: 5px;
+}
+
+fieldset {
+    padding: 0 20px 0 20px;
+    border: 0;
+}
+
+div.one {
+    float: left;
+	text-align: center;
+    clear: both;
+	padding-top: 10px;
+	font-family: "Cormorant Garamond", sans-serif;
+	font-size: 16px;
+}
+
+#submit{
+	font-family: "DM Sans", sans-serif;
+	clear: both;
+	width: 29em;
+	height: 30px;
+	background-color:#110B6B;
+    color: white;
+	text-align:center;
+	line-height:20px;
+	font-size:14px;
+	font-weight:bold;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+
+.tooltip {
+	display: block; 
+	position: absolute; 
+	visibility: hidden;
+	left: 35em;
+	top: 42em; 
+	width: 15em;
+	padding: 0.5em;
+	font-weight: normal;
+	color: #FFF;
+	background-color: #000000;
+	border: 2px;
+    font-family: "DM Sans", sans-serif;
+}
+
+.error {
+	color: #D92525;
+}
+
+span.error{
+	padding-left: 10px;
+	font-weight: bold;
+	color: #D92525;
+    font-size: 12px;
+}
+
+.correct {
+	color: green;
+}
+
+span.correct {
+	padding-left: 12px;
+	font-weight: bold;
+	color: green;
+    font-size: 12px;
+}
+
+#posttip {
+    font-family: "DM Sans", sans-serif;
+	display: block; 
+	position: absolute; 
+	visibility: hidden;
+	left: 35em;
+	top: 840px; 
+	width: 15em;
+	padding: 0.5em;
+	font-weight: normal;
+	color: #FFF;
+	background-color: black;
+	border: 2px;
+}
+
+iframe {
+    width: 90%;
+    height: 31em;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#rightform {
+    float: right;
+    width: 420px;
+}
+
+#hcard-Sarah-Aristei {
+    color: white;
+}
+
+#hcard-Sarah-Aristei a {
+    color: white;
+    
+    
+}
+
+.html, .css, .javascript {
+    font-size: 15px;
+    margin: 0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: inline-block;
+    font-family: "DM Sans", sans-serif;
+
+}
+
+
+/*---------------------------FORM CSS--------------------------------*/
+/*---------------------------FORM CSS--------------------------------*/
+#desc {
+    font-size: 17px;
+    color: black;
+    
+}
+
+#desc b {
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+}
+
+
+@media only screen and (max-width: 527px) {
+body {
+    margin: 0;
+    padding: 0;
+
+}
+
+#wrapper {
+    display: grid;
+    grid-template-areas:
+    "headergrid"
+    "navgrid"
+    "maingrid"
+    "footergrid";
+    grid-template-columns: 100%;
+    grid-template-rows: 205px 55px auto auto; 
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    grid-area: headergrid;
+}
+    
+.logo {
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+#mymobilenav {
+    grid-area: navgrid;
+    padding-top: 5px;
+    visibility: visible;
+    display: block;
+    position: relative;
+    background-color:#110B6B;
+    height: auto;
+    width: 100%;
+}
+
+.normalnav {
+    visibility: hidden;
+    display: none;
+}
+
+.skip-link {
+    position: absolute;
+    margin-left: 250px;
+    margin-top: 15px;
+    top: auto;
+    width: 150px;
+    height: 25px;
+    color: white;
+    font-size: 17px;
+    
+}
+
+.socialmedia {
+    width: auto;
+    float: left;
+    margin: 0;
+    padding-left: 10px;
+}
+
+a.icon {
+    color: white;
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 0;
+    padding-right: 25px;
+    margin-top: 12px;
+    text-decoration: none;
+    font-size: 28px;
+    padding-bottom: 15px;
+}
+
+#mobilelinks {
+    display: none;
+    padding-top: 55px;
+    height: auto;
+    background-color:#110B6B;
+}
+
+
+#mymobilenav li a {
+    padding: 14px 16px;
+    text-decoration: none;
+    text-align: center;
+    display: block;
+    font-size: 18px;
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    background-color:#110B6B;
+    border-radius: 25px;
+}
+
+#mymobilenav .active {
+    color: black;
+    background-color: white;
+    text-decoration: none;
+    text-align: center;
+    display: block;
+    font-size: 18px;
+    font-family: "DM Sans", sans-serif;
+}
+
+
+
+#mobilelinks li a:hover {
+    color: black;
+    background-color: white;
+}
+
+#iconshop {
+    float: right;
+    font-size: 20px;
+    padding-left: 0;
+    padding-right: 5px;
+}
+
+.shopphone {
+    padding: 14px 16px;
+    padding-left: 44px;
+    text-decoration: none;
+    text-align: center;
+    display: block;
+    font-size: 18px;
+    font-family: "DM Sans", sans-serif;
+    background-color:#110B6B;
+    color: white;
+    border-radius: 25px;
+}
+    
+#dropdown a:hover {
+    color: black;
+    background-color: white;
+}
+
+#dropdown-contentphone {
+    text-align: center;
+    font-size: 17px;
+    font-family: "DM Sans", sans-serif;
+    background-color: #e7e7e7;
+    font-family: "DM Sans", sans-serif;
+    display: none;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    padding-bottom: 10px;
+}
+
+#dropdown-contentphone a {
+    text-decoration: none;
+    text-align: center;
+    font-size: 18px;
+    color: black;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: block;
+    z-index: 1;
+    background-color: #cfcfcf;
+}
+
+.shopactive {
+    color: black;
+    padding: 14px 16px;
+    background-color: white;
+    text-decoration: none;
+    text-align: center;
+    display: block;
+    font-size: 18px;
+    font-family: "DM Sans", sans-serif;
+    padding-right: 15px;
+    padding-left: 40px;
+    border-radius: 25px;
+}
+
+footer {
+    grid-area: footergrid;
+    background-color:#110B6B;
+    color: white;
+    border-top: solid 15px #110B6B;
+    font-family: "Cormorant Garamond", serif;
+    width: 100%;
+}
+    
+footer section {
+    background-image: url("../img/chartmedia.jpg");
+    padding: 30px 0 4em 0;
+    margin-bottom: 25px;
+    border-left: solid 20px #110B6B;
+    border-right: solid 20px #110B6B;
+}
+    
+footer section p {
+    margin-left: 50px;
+    margin-right: 50px;
+}
+    
+footer input[type=text] {
+    margin-top: 2em;
+    padding: 15px 9em 15px 15px;
+    font-size: 17px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+    color:black;
+    border: 0;
+    border-bottom: 5px solid black;
+}
+    
+.footeraside {
+    display: block;
+}
+    
+.footeraside1 {
+    display: none;
+    
+}
+    
+.footeraside2 {
+    display: block;
+    text-align: center;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+    
+.footeraside3 {
+    display: block;
+    font-size: 17px;
+    text-align: center;
+}
+
+#indexmain {
+    margin-left: 0;
+    margin-right: 0;
+    float: none;
+    display: block
+}
+
+#indexmain img {
+    margin-bottom: 20px;
+    margin-left: 0;
+    margin-right: 0;
+    width: 330px;
+    float: none;
+}
+
+#indexmain p {
+    margin: 0 60px 0 60px;
+}
+
+#indexmain button {
+    margin-bottom: 30px;
+}
+
+#errormain img {
+    width: auto;
+    height: 40%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    margin-top: 60px;
+}
+
+#errormain {
+    background-color:#110B6B;
+    padding-bottom: 10px;  
+}
+
+
+#shopmain section img {
+    padding: 2em 0 3em 0;
+    margin: 0 auto 0 auto;
+    display: block;
+}
+
+.shopright {
+    float: none;
+}
+
+#productmain {
+    width: 100%;
+}
+
+#productmain img {
+    width: 90%;
+    float: none;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2em;
+}
+
+#productmain aside {
+    float: none;
+    text-align: left;
+    width: auto;
+    margin: 40px 0 5em 40px;
+}
+
+#desc b {
+    font-size: 17px;
+}
+
+#desc {
+    text-align: left;
+}
+
+#productmain aside li {
+    text-align: left;
+    font-size: 19px;
+    margin-right: 1em;
+}
+
+#productmain ul {
+    margin-bottom: 25px;
+}
+
+#productmain aside img {
+    margin: 0;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    float:none;
+    width: 25%;
+}
+
+#productmain aside button {
+    float: right;
+    width: 10em;
+    padding: 12px 20px 20px 15px;
+    border: 5px solid #950101;
+    margin-right: 50px;
+    margin-left: 60px;
+}
+
+#notes {
+    float: left;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    padding: 15px 13em 50px 15px;
+    font-size: 17px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+    color:black;
+    border: 3px solid black;
+}
+
+#aboutmain section {
+    background-image: url("../img/aboutback.jpg");
+    padding: 30px 50px 50px 50px;
+}
+
+.panel p {
+    color:black;
+    line-height: 1.4;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.panel {
+    padding: 20px 2rem 20px 2rem;
+    background-color: white;
+    border-radius: 25px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#cartmain {
+    grid-area: maingrid;
+    display: grid;
+    grid-template-areas:
+    "cartgrid1"
+    "cartgrid3"
+    "cartgrid2";
+    grid-template-rows: 70px 450px auto;
+    grid-template-columns: 100%;
+    margin: 20px 0 30px 15px;
+}
+
+#cartmain aside {
+    grid-area: cartgrid1;
+}
+
+#cartgrid3 p {
+    display: inline-block;
+}
+
+.cartimg {
+    display: block;
+    float: left; 
+    margin-right: 15px;
+}
+
+.cross {
+    margin-left: 2px;
+}
+
+.quantity {
+    display: block; 
+    margin-top:20px;
+}
+
+#cartsection1, #cartsection2, #cartsection3 {
+    margin-top: 30px;
+    float: left;
+    display: block;
+}
+
+#cartgrid2 {
+    grid-area: cartgrid2;
+    width: 90%;
+    background-color:#110B6B;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    height: 30em;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: white;
+    border-radius: 25px;
+}
+
+#cartgrid2 button {
+    width: 15em;
+    padding: 12px 20px 15px 15px;
+    border: 0;
+    margin-right: 60px;
+    text-align: center;
+    background-color: green;
+    color: white;
+    font-size: 20px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+}
+
+#formmain {
+    grid-area: maingrid;
+    background-color:#110B6B;
+    float: left;
+    margin: 50px 0 50px 0;
+    padding: 40px 0 50px 0;  
+}
+
+#theForm {
+	background-color: white;
+	margin: 0 auto;
+    float: none;
+	padding: 14px 0 14px 20px;
+    
+    border-radius: 25px;
+    width: 500px;
+
+
+
+
+    
+}
+ #theForm #fieldset {
+    width: 400px;
+    margin-right: 40px;
+    padding-right: 0;
+}
+
+
+
+span.error {
+    float: left;
+}
+
+#posttip {
+    font-family: "DM Sans", sans-serif;
+	display: block; 
+	position: absolute; 
+	visibility: hidden;
+	left: 18em;
+	top: 840px; 
+	width: 15em;
+	padding: 0.5em;
+	font-weight: normal;
+	color: #FFF;
+	background-color: black;
+	border: 2px;
+}
+
+#firstName, #lastName, #email, #phone, #city, #state, #postcode {
+    width: 150px;
+}
+
+
+
+.tooltip {
+	display: block; 
+	position: absolute; 
+	visibility: hidden;
+	left: 18em;
+	top: 42em; 
+	width: 15em;
+	padding: 0.5em;
+	font-weight: normal;
+	color: #FFF;
+	background-color: #000000;
+	border: 2px;
+    font-family: "DM Sans", sans-serif;
+
+
+}
+
+fieldset {
+    padding: 0 30px 0 5px;
+    border: 0;
+}
+
+#rightform {
+    float: none;
+}
+    
+}
+
+
+
+
+@media only screen and (max-width: 768px) {
+#wrapper {
+    display: grid;
+    width: 100%;
+    grid-template-areas:
+    "headergrid"
+    "navgrid"
+    "maingrid"
+    "footergrid";
+    grid-template-columns: 100%;
+    grid-template-rows: 205px 55px auto auto; 
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    width: 100%;
+}
+
+nav {
+    height: 110%;
+}
+
+.normalnav {
+    visibility:visible;
+
+}
+
+.normalnav ul {
+    justify-content: end;
+    flex-direction: row;
+}
+
+.normalnav li {
+    padding-bottom: 10px;
+}
+
+.normalnav li a {
+    padding: 0 20px 0 20px;
+}
+
+.normalnav li:hover {
+    margin-bottom: 5px;
+    border-radius: 25px;
+    
+}
+
+.active {
+    border-radius: 25px;
+    padding-bottom: 12px;
+}
+
+.dropdown li {
+    height: 45px;
+}
+
+.dropdown {
+    width: 100px;
+}
+
+#indexmain img {
+    margin: 0;
+    width: 390px;
+    float: none;
+}
+
+
+footer {
+    grid-area: footergrid;
+    background-color:#110B6B;
+    color: white;
+    border-top: solid 15px #110B6B;
+    font-family: "Cormorant Garamond", serif;
+}
+
+
+footer input[type=text] {
+    margin-top: 2em;
+    padding: 15px 11em 15px 15px;
+    font-size: 17px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+    color:black;
+    border: 0;
+    border-bottom: 5px solid black;
+}
+
+footer .form button {
+    padding: 12px 15px 15px 15px;
+    margin-left: 0;
+    margin-top: 10px;
+    font-size: 10px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 600;
+    border-top: 0;
+    border-left: 0;
+    font-size: 17px;
+    color: white;
+    background-color: black;
+}
+
+footer section {
+    padding: 30px 0 4em 0;
+    margin-bottom: 25px;
+    border-left: solid 20px #110B6B;
+    border-right: solid 20px #110B6B;
+}
+
+footer section p {
+    margin-left: 80px;
+    margin-right: 50px;
+}
+
+footer h2 {
+    font-size: 25px;
+}
+
+.footeraside2 {
+    grid-area: footeraside2;
+    font-size: 19px;
+}
+
+.footeraside3 {
+    grid-area: footeraside3;
+    text-align: center;
+    font-size: 19px;
+    padding-right: 10px;
+}
+
+.footeraside4 {
+    grid-area: footeraside4;
+    font-size: 19px;
+    padding-bottom: 20px;
+    padding-right: 10px;
+}
+
+#indexmain {
+    margin-left: 0;
+}
+
+#indexmain p {
+    margin: 0 60px 0 60px;
+}
+
+#indexmain img {
+    margin-bottom: 20px;
+    float: none;
+}
+
+#indexmain button {
+    margin-bottom: 30px;
+}
+
+#shopmain section img {
+    padding: 2em 0 3em 0;
+    margin: 0 auto 0 auto;
+    display: block;
+}
+
+.shopright {
+    float: none;
+}
+
+.panel p {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+span.error {
+    font-size: 15px;
+}
+
+span.correct {
+    font-size: 15px;
+}
+
+#theForm {
+    width: 550px;
+}
+
+#submit {
+    width: 33em;
+	height: 50px;
+}
+
+#posttip, .tooltip {
+    left:20em;
+}
+
+#rightform {
+    float: none;
+    width: auto;
+    margin-left: 20px;
+}
+
+iframe {
+    height: 20em;
+}
+
+#hcard-Sarah-Aristei {
+    color: white;
+    font-size: 18px;
+}
+
+#productmain img {
+    float: none;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 4em;
+}
+
+#productmain aside li {
+    font-size: 20px;
+    margin-right: 6em;
+}
+
+#cartmain {
+    display: grid;
+    grid-template-areas: 
+    "cartgrid1"
+    "cartgrid3"
+    "cartgrid2";
+    grid-template-rows: 70px 450px auto;
+    grid-template-columns: 550px;
+    margin-left: 50px;
+}
+
+#cartmain aside {
+    grid-area: cartgrid1;
+}
+
+#cartgrid3 {
+    grid-area: cartgrid3;  
+}
+
+#cartgrid, #cartgrid2, #cartgrid3 {
+    margin: 0 auto 0 auto;
+}
+
+#cartgrid2 {
+    grid-area: cartgrid2;
+    width: 20em;
+    display: block;
+    margin: 0 auto 0 auto;
+    padding-left: 30px;
+    font-size: 20px;   
+}
+
+#cartgrid2 button {
+    width: 15em;
+    font-size: 23px;
+}
+}
+

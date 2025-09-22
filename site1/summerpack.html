@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bring back the feeling of Summer.">
+    <title>Summer bundle | Sarah's Forecast</title>
+    <link href="css/styles.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="wrapper"> 
+    <header>
+        <img class="logo" src="img/logo.jpg" alt="Sarah's Forecast logo" width="250" height="184">
+    </header>
+    <nav class="normalnav">
+        <a href="#productmain" class="skip-link">Skip to main content</a>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        </ul>
+        <span class="dropdown">
+            <span id="shopactive">
+                <a href="shop.html">Shop</a>
+            </span>
+        <span class="dropdown-content">
+            <a class="summer" href="summer.html">Summer weather</a>
+            <a class="autumn" href="autumn.html">Autumn weather</a>
+            <a class="spring" href="spring.html">Spring weather</a>
+            <a class="winter" href="winter.html">Winter weather</a>
+        </span>
+        </span>
+        <ul>
+        <li><a href="about.html">About</a></li>
+        </ul>
+        <ul>
+        <li><a href="cart.html">Cart</a></li>
+        </ul>
+        <ul>
+        <li><a href="form.html">Sign-up</a></li>
+        </ul>
+        </nav>
+
+
+        <nav id="mymobilenav">
+            <a href="#productmain" class="skip-link">Skip to main content</a>
+            <img class="socialmedia" src="img/socialmedia.jpg" alt="Facebook, Instagram, TikTok icons">
+            <div id="mobilelinks">
+            <ul>
+            <li><a href="index.html">Home</a></li>
+            </ul>
+            <span id="dropdown"> <a href="javascript:void(0);" class="shopactive" onclick="myFunction2()">Shop<i class="fa-solid fa-chevron-down" id="iconshop"></i></a> 
+            <span id="dropdown-contentphone">
+                <a href="shop.html">Shop - All</a>
+                <a class="summer" href="summer.html">Summer weather</a>
+                <a class="autumn" href="autumn.html">Autumn weather</a>
+                <a class="spring" href="spring.html">Spring weather</a>
+                <a class="winter" href="winter.html">Winter weather</a>
+            </span>
+        </span>
+        <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="form.html">Sign-up</a></li>
+        </ul>
+        </div>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars" aria-hidden="true"></i>
+            <span class="sr-only">Icon</span>
+        </a> 
+</nav>
+    <main id="productmain">
+        <img src="img/summerprod.jpg" alt="">
+        <aside>
+            <p style="color:#950101;">Summer weather</p>
+            
+            <h1 style="color:#950101; font-family: Anton, sans-serif; font-size: 45px; float: left; margin-right: 150px;">Summer bundle</h1>
+            
+            <section id="desc">
+                <h4>Description</h4>
+                <p><b>Humidity:</b> Low/Medium</p>
+                <p><b>Wind:</b> Low/Medium</p>
+                <p><b>Temp/UV:</b> Medium/High</p>
+                <p><b>Cloud coverage:</b> Low/Medium</p>
+                </section>
+            <br>
+                <ul>
+                <li>The perfect Summer weather.</li>
+                <li>This bundle includes the opportunity to pick the humidity, wind levels, temp/UV levels and cloud coverage of your choice.</li>
+                <li>Lasts 8 hours in a 10km range.</li>
+                <li>We will contact you after your purchase to finalise details and other requests.</li>
+                <li>Please take necessary precautions. Sarah's Forecasts is not responsible in the case of injury or death.</li>
+            </ul>
+            <h4>Quantity</h4>
+            <img src="img/quantity.jpg" alt="">
+            
+            <form>
+                <label for="notes"><h4>Notes</h4><input type="text" placeholder="Put notes here..." id="notes" name="notes"></label>
+            </form>
+            <h3 style="display: inline-block">$159.99</h3>
+            <button>Buy Now</button>
+        </aside> 
+    </main>
+    <footer>
+           <section>
+            <h2>Sign up to Sarah's Broadcast to receive 10% off your next order!</h2>
+            <form action="/action_page.php" class="form" id="emailfooter">
+                <input type="text" placeholder="Email address" class="emailbar">
+                    <button type="submit" class="searchbarbutton">Subscribe</button>
+            </form>
+        </section>
+        <aside class="footeraside">
+            <aside class="footeraside1">
+                <h2>Socials</h2>
+                <img class="socialmedia" src="img/socialmedia.jpg" alt="Facebook, Instagram, TikTok icons" width="180" height="50">
+            </aside>
+            <aside class="footeraside2">
+                <h2>Sitemap</h2>
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop - All</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="form.html">Sign-up</a></li>
+            </ul>
+            </aside>
+            <aside class="footeraside3">
+                <h2>Contact</h2>
+                <p>Address:</p>
+                <p>00 Sylvanian St, 0000 Narnia</p>
+                <br>
+                <p>Email:</p>
+                <p>admin@admin.com.au</p>
+                <br>
+                <p>Phone:</p>
+                <p>0000 000 000</p>
+            </aside>
+            
+        </aside>
+        <aside class="footeraside4">
+            <p>With thanks to the creators of images used on this site including: <a href="https://www.vecteezy.com/vector-art/9826486-social-media-icons-black-and-white-rounded">Vecteezy, </a> <a href="https://www.pinterest.com.au/pin/547328160940222847/">Pinterest, </a> <a href="https://www.freepik.com/free-vector/kawaii-glass-cup_146541653.htm#fromView=search&page=1&position=9&uuid=5bb865c4-3e7a-4d52-a3a9-daed29dccc09">Freepik - 1, </a> <a href="https://www.freepik.com/free-vector/watercolor-weather-effects-collection_18895699.htm#fromView=search&page=1&position=51&uuid=f6511d08-8d73-4f06-9a76-aed9dfbcde76">Freepik - 2, </a> 
+                <a href="https://www.freepik.com/free-vector/summer-beach-scene-template_38011545.htm#fromView=search&page=1&position=0&uuid=6876d35d-f906-45a2-83c5-64f736eba3bf">Freepik - 3, </a> <a href="https://www.freepik.com/free-vector/hand-drawn-flat-autumn-landscape_20283724.htm#fromView=search&page=1&position=0&uuid=26ace681-38b3-42af-ab2e-af95a3521883">Freepik - 4, </a> <a href="https://www.freepik.com/free-vector/cartoon-winter-snowy-landscape-with-lake-forest_132093934.htm#fromView=search&page=1&position=46&uuid=28b4ea9f-d120-4490-a89d-eab3879055ef">Freepik - 5, </a>
+                <a href="https://www.freepik.com/free-vector/path-cherry-forest-near-mountain-cartoon-background-japan-sakura-tree-scenery-beautiful-valley-oriental-sunny-day-park-with-green-grass-cute-falling-pink-blossom-petal-outdoor-environment_82662004.htm#fromView=search&page=1&position=2&uuid=aa67bb09-9348-46ba-b3c7-f0ae4f6e0e93">Freepik - 6, </a>
+                <a href="https://www.freepik.com/free-vector/watercolor-autumn-leaves-falling_18774852.htm">Freepik - 7, </a> <a href="https://www.freepik.com/free-vector/flat-style-spring-flower-collection_6849292.htm#fromView=search&page=1&position=0&uuid=759d1353-1b3f-483a-9c7d-a171d8f0c979">Freepik - 8</a>
+            </p>
+            <p>Use of the content is for educational purposes only.</p>
+        </aside>
+    </footer>
+</div>
+<script>
+    function myFunction() {
+      var x = document.getElementById("mobilelinks");
+      if (x.style.display === "block") {
+        x.style.display = "none";
+      } else {
+        x.style.display = "block";
+      }
+    }
+
+    function myFunction2() {
+      var y = document.getElementById("dropdown-contentphone");
+      if (y.style.display === "block") {
+        y.style.display = "none";
+      } else {
+        y.style.display = "block";
+      }
+    }
+    </script>
+</body>
+</html>
